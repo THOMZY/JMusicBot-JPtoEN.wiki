@@ -1,6 +1,3 @@
-Setup guide !
----
-
 ## 1️⃣ Install Java
 * JMusicBot requires Java 11
 * Instructions on how to install Java on your system: [Installing Java](https://github.com/THOMZY/JMusicBot-JPtoEN/wiki/installing-java)

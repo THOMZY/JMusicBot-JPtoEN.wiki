@@ -19,7 +19,7 @@ Welcome to the JMusicBot-JPtoEN wiki!
   * Make sure that 'Public Bot' is unchecked, and 'Message Content Intent' and 'Server Members Intent' are checked
 * Create the config file
   * Running the bot without a config file will prompt you for a bot token and a user ID. After you provide these, it will generate a config file for you.
-  * An example `config.txt` file can be found on [Example Config](config.md). You can create a `config.txt` file in the same folder as the bot, paste the contents of the example config file, and modify the values in it.
+  * An example `config.txt` file can be found on [Example Config](https://raw.githubusercontent.com/THOMZY/JMusicBot-JPtoEN/refs/heads/develop/src/main/resources/reference.conf). You can create a `config.txt` file in the same folder as the bot, paste the contents of the example config file, and modify the values in it.
   * See [Getting a Bot Token](getting-a-bot-token.md) and [Finding Your User ID](finding-your-user-id.md) if you need help with finding some values for the config.
 
 !!! You must restart the bot every time you edit `config.txt`. It is recommended to fully shut down the bot before editing the file.
